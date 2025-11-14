@@ -26,7 +26,7 @@ const MapComponent = ({ farms = [] }) => {
       : defaultCenter;
 
   return (
-    <LoadScript googleMapsApiKey={AIzaSyD1RI6Meqf3X4WhBkTaBs9xI_nNz0rc4rc}>
+    <LoadScript googleMapsApiKey={}>
       <GoogleMap mapContainerStyle={containerStyle} center={center} zoom={5}>
         {farms.map(
           (farm, index) =>
